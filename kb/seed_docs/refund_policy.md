@@ -1,0 +1,1 @@
+Refunds are processed within 5–7 business days upon approval. Customers must provide the order ID. For partial refunds, shipping fees may be excluded.

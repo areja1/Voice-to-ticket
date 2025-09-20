@@ -1,0 +1,6 @@
+{
+    "call_id": "uuid-or-int",
+    "hits": [
+        {"doc_id": "refund_policy", "snippet": "Refunds are processed within 5–7 business days.", "score": 14.2}
+    ]
+}

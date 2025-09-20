@@ -1,0 +1,12 @@
+{
+    "call_id": "uuid-or-int",
+    "ticket": {
+        "title": "Password reset request",
+        "body": "Customer cannot log in; requesting password reset.",
+        "fields": {"intent": "password_reset", "urgency": "medium"}
+},
+"reply": {
+"text": "I’m sorry you’re locked out. Here’s how to reset...",
+"citations": [{"doc_id": "password_reset", "span": [0, 120]}]
+}
+}

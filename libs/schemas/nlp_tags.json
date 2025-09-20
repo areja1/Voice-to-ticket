@@ -1,0 +1,7 @@
+{
+    "call_id": "uuid-or-int",
+    "intent": "password_reset",
+    "urgency": "medium",
+    "sentiment": "frustrated",
+    "key_phrases": ["reset password", "locked out"]
+}

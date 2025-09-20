@@ -1,0 +1,9 @@
+{
+    "call_id": "uuid-or-int",
+    "segments": [
+    {"speaker": "S0", "start": 0.0, "end": 2.4, "text": "Hi, I can’t log in to my account."}
+    ],
+    "language": "en",
+    "wer": 0.11,
+    "uncertain_spans": [[5,8]]
+    }

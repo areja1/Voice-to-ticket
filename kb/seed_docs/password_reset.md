@@ -1,0 +1,1 @@
+To reset your password, use the "Forgot Password" link on the login page. An email with a secure link will be sent. If you don’t receive it, check spam or contact support.
